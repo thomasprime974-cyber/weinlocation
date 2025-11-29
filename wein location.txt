@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wein location</title>
+  <style>
+    :root {
+      --wein-yellow: #f4d03f;
+      --wein-black: #1a1a1a;
+      --wein-grey: #e0e0e0;
+      --wein-white: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--wein-grey);
+    }
+    header {
+      background: var(--wein-black);
+      color: var(--wein-yellow);
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: var(--wein-yellow);
+      padding: 10px;
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+    nav a {
+      color: var(--wein-black);
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: var(--wein-white);
+      padding: 80px 20px;
+      text-align: center;
+      border-bottom: 4px solid var(--wein-yellow);
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--wein-white);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      text-align: center;
+      border-top: 4px solid var(--wein-yellow);
+    }
+    #reservation form {
+      border-left: 6px solid var(--wein-yellow);
+    }
+    button[type="submit"] {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: var(--wein-black);
+      color: var(--wein-yellow);
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #suggestion {
+      background: var(--wein-white);
+      border-left: 6px solid var(--wein-yellow);
+    }
+    footer {
+      background: var(--wein-black);
+      color: var(--wein-yellow);
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Wein location</h1>
+  </header>
+
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#">Services</a>
+    <a href="#">Produits</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Bienvenue sur notre site</h2>
+    <p>Le spécialiste de la location de voitures à La Réunion et à Mayotte</p>
+  </section>
+
+  <section class="section">
+    <h3>Nos Services</h3>
+    <div class="cards">
+      <div class="card">location voitures</div>
+      <div class="card">Location utilitaires</div>
+      <div class="card">Location deux roues</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>À propos</h3>
+    <p>WEIN LOCATION, établie depuis 1999 à l'Île de la Réunion et comptabilisant plus de 20 ans d'expérience dans la Location de Voiture vous propose de Louer une Voiture parmi une large gamme de véhicules allant de la petite citadine à la berline de prestige, en passant par la Location de Véhicules Utilitaires aménagés au meilleur prix.
+
+Quelques que soient vos besoins, trouvez la voiture de location qui vous convient sur notre site internet. Spécialement conçu pour la réservation en ligne, réservez à des prix avantageux parmi une large gamme de voitures. Weinlocation s’engage à vous offrir un service premium et une voiture de location qui vous conviennent.
+
+Chez weinlocation, nous vous aiderons à trouver la voiture de location qui correspond à vos besoins. Faites de votre voyage à la Réunion une expérience inoubliable. Avec 7 agences de location à la Réunion et maintenant 2 agences à Mayotte, louer une voiture n'a jamais été aussi simple !
+
+Réservez votre véhicule en quelques clics sur notre site web www.weinlocation.com.
+
+Pourquoi Wein Location ?
+
+  Des services adaptés à vos besoins
+  Un large choix de véhicules
+  Présent à La Réunion et Mayotte
+  Plus de 20 ans de savoir faire</p>
+  </section>
+
+  <section class="section" id="reservation">
+    <h3>Réserver un véhicule</h3>
+    <form class="booking-form" style="display:grid; gap:20px; background:white; padding:20px; border-radius:12px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+      <label>
+        Nombre total de personnes :
+        <input type="number" name="personnes" min="1" style="width:100%; padding:8px; border-radius:8px; border:1px solid #ccc;" />
+      </label>
+      <label>
+        Nombre de valises :
+        <input type="number" name="valises" min="0" style="width:100%; padding:8px; border-radius:8px; border:1px solid #ccc;" />
+      </label>
+
+      <div>
+        <p>Type d'utilisation :</p>
+        <label><input type="radio" name="usage" value="touristique" /> Touristique</label><br />
+        <label><input type="radio" name="usage" value="local" /> Usage local</label><br />
+        <label><input type="radio" name="usage" value="professionnel" /> Professionnel</label>
+      </div>
+
+      <label>
+        Siège bébé :
+        <input type="checkbox" name="siege_bebe" /> Ajouter un siège bébé
+      </label>
+
+      <label>
+        GPS :
+        <input type="checkbox" name="gps" /> Ajouter un GPS
+      </label>
+
+      <label>
+        Assurance premium :
+        <input type="checkbox" name="assurance" /> Ajouter une assurance premium
+      </label>
+
+      <label>
+        Conducteur additionnel :
+        <input type="checkbox" name="conducteur_additionnel" /> Ajouter un conducteur supplémentaire
+      </label>
+
+      <label>
+        Boîte automatique :
+        <input type="checkbox" name="automatique" /> Préférence pour une boîte auto
+      </label>
+
+      <label>
+        Type de carburant :
+        <select name="carburant" style="width:100%; padding:8px; border-radius:8px; border:1px solid #ccc;">
+          <option value="essence">Essence</option>
+          <option value="diesel">Diesel</option>
+          <option value="electrique">Électrique</option>
+          <option value="hybride">Hybride</option>
+        </select>
+      </label>
+
+      <label>
+        Livraison du véhicule :
+        <input type="checkbox" name="livraison" /> Livraison à l'hôtel ou à domicile
+      </label>
+      
+      <label>
+        Modèle souhaité :
+        <select name="modele" style="width:100%; padding:8px; border-radius:8px; border:1px solid #ccc;">
+          <option value="clio">Renault Clio</option>
+          <option value="208">Peugeot 208</option>
+          <option value="308">Peugeot 308</option>
+          <option value="duster">Dacia Duster</option>
+          <option value="trafic">Renault Trafic</option>
+          <option value="minibus">Minibus 9 places</option>
+        </select>
+      </label>
+
+      <label>
+        Agence de départ :
+        <select name="agence" style="width:100%; padding:8px; border-radius:8px; border:1px solid #ccc;">
+          <option value="reunion">Île de la Réunion</option>
+          <option value="mayotte">Mayotte</option>
+        </select>
+      </label>
+
+      <label>
+        Date de départ :
+        <input type="date" name="date_depart" style="width:100%; padding:8px; border-radius:8px; border:1px solid #ccc;" />
+      </label>
+
+      <label>
+        Date de retour :
+        <input type="date" name="date_retour" style="width:100%; padding:8px; border-radius:8px; border:1px solid #ccc;" />
+      </label>
+
+      <div id="prix" style="padding:15px; background:var(--wein-white); border-left:6px solid var(--wein-yellow); border-radius:10px; display:none;">
+        <h4>Estimation du prix</h4>
+        <p id="prix-text">Complétez les champs pour voir le tarif.</p>
+      </div>
+
+      <button type="submit" style="padding:12px; border:none; border-radius:8px; background:var(--wein-black); color:var(--wein-yellow); font-size:16px; cursor:pointer;">Valider la réservation</button>
+    </form>
+
+    <div id="suggestion" style="margin-top:30px; padding:20px; background:#eef2f3; border-radius:12px; display:none;">
+      <h4>Suggestion de véhicule</h4>
+      <p id="suggestion-text">Veuillez remplir le formulaire pour obtenir une recommandation.</p>
+    </div>
+
+    <script>
+      const form = document.querySelector('.booking-form');
+      const suggestionBox = document.getElementById('suggestion');
+      const suggestionText = document.getElementById('suggestion-text');
+
+      form.addEventListener('input', () => {
+        const personnes = parseInt(form.personnes.value) || 0;
+        const valises = parseInt(form.valises.value) || 0;
+        const usage = form.usage.value;
+
+        if (personnes === 0) return;
+
+        suggestionBox.style.display = 'block';
+
+        let vehicule = "";
+
+        if (personnes <= 2 && valises <= 2) vehicule = "Citadine";
+        else if (personnes <= 4 && valises <= 3) vehicule = "Compacte ou Berline";
+        else if (personnes <= 7) vehicule = "Minivan";
+        else vehicule = "Van ou Minibus";
+
+        if (usage === "professionnel") vehicule += " (version utilitaire recommandée)";
+        if (usage === "touristique") vehicule += " idéal pour les déplacements touristiques";
+
+        suggestionText.textContent = `Nous vous recommandons : ${vehicule}`;
+      });
+    </script>
+  </section>
+
+  <footer>
+    <p>© 2025 - Votre entreprise</p>
+  </footer>
+</body>
+</html>
